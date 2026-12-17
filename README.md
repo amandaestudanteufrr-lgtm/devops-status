@@ -26,3 +26,6 @@ Dockerfile, Compose, script de ambiente, CI, CD, Terraform e runbook são sua at
 
 ## Uso de IA
 Preserve [AGENTS.md](AGENTS.md), CLAUDE.md, GEMINI.md e .github/copilot-instructions.md ao copiar ou versionar o projeto. O AGENTS.md contém o protocolo de tutoria socrática: utilize a IA para entender, diagnosticar e revisar suas tentativas, sem delegar a solução avaliada. Caso a ferramenta não descubra as instruções automaticamente, compartilhe o AGENTS.md no início do chat. O protocolo é uma orientação pública; cabe a você compreender, implementar e demonstrar cada marco.
+
+## Objetivo da aplicação
+O Painel de Status é uma aplicação web estática criada para monitorar e exibir o status de serviços fictícios durante o módulo de DevOps. O projeto serve como base prática para aplicar versionamento com Git, automação com Docker, integração e entrega contínuas (CI/CD), infraestrutura como código e observabilidade.
